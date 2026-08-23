@@ -1,0 +1,6 @@
+{
+  "name": "ViperArcade — Cross-Platform Snake (.exe, .apk, .dmg)",
+  "description": "High-performance arcade Snake game with direct downloads for Windows (.exe), Android (.apk), and macOS (.dmg), touch swipe & virtual D-pad controls, custom themes & layouts, customizable snake skins, and Python Pygame source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
